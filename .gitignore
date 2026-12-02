@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+screenshots/
+reports/
+# Virtual environments
+.venv
+
+allure-results/
+allure-report/
+
+.auth/
+.idea/
+
+# Windows shortcut
+*.lnk
+
+# personal notes / manual
+dos/
+相关.txt
+
